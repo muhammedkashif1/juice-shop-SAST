@@ -48,6 +48,7 @@
     "..."
   ],
   "scripts": {
+    "stop": "pkill -f 'node server.js'",
     "build": "npm run build:frontend && npm run build:server",
     "build:frontend": "cd frontend && npm run build",
     "build:server": "tsc",
